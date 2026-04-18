@@ -1,0 +1,19 @@
+service: signal-detector-api
+
+provider:
+  name: aws
+  runtime: python3.9 
+  region: us-east-1
+  timeout: 30 # <--- ADD THIS LINE (30 seconds)
+
+functions:
+  detectSignal:
+    handler: handler.lambda_handler
+    events:
+      - http:
+          path: /api/signals/expansion
+          method: post
+          cors: true
+
+plugins:
+  - serverless-offline

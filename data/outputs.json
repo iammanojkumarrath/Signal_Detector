@@ -1,0 +1,14 @@
+[
+  {
+    "company": "coin base",
+    "signal_type": "regional_multilingual_expansion",
+    "source_url": "https://www.coinbase.com/careers/positions",
+    "matched_keywords": [
+      "remote - india",
+      "hyderabad"
+    ],
+    "signal_score": 60,
+    "detected_at": "2026-04-17T18:11:57.155499",
+    "reason": "Detected expansion/language hiring intent based on keywords."
+  }
+]
